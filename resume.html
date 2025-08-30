@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Shivani Portfolio</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="resume.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Shivani's Portfolio</div>
+        <div class="hamburger" onclick="toggleMenu()">
+          <svg width="30" height="30" viewBox="0 0 100 80" fill="white">
+            <rect width="100" height="15"></rect>
+            <rect y="30" width="100" height="15"></rect>
+            <rect y="60" width="100" height="15"></rect>
+          </svg>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skill.html">Skills</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Resume Section -->
+  <main style="padding-top: 100px; text-align:center;">
+    <section class="resume-section">
+      <h1 class="he">My Resume</h1>
+      <div class="about-image">
+        <img src="resume.jpg.jpg" style="max-width: 20%; border-radius: 10px;">
+      </div>
+      <p class="he1" style="margin-bottom: 40px;">Click the button below to download my resume in PDF format.</p>
+      
+      <a href="resume.pdf" download class="btn-primary" style="text-decoration: none;
+  padding: 12px 30px;
+  background-color: #03dac6;
+  font-family: 'Corbel';
+  color: #000;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease;">
+        Download Resume
+      </a>
+    </section>
+  </main>
+<footer style="margin-top: 40px;">
+  <div class="footer-container" style="background-color: #2c3e50; text-align: center; padding: 20px; color: #fff;">
+    <p class="h">&copy; 2025 Shivani Patil. All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

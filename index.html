@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Hero Section</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Shivani's Portfolio</div>
+        
+        <div class="hamburger" onclick="toggleMenu()">
+          <svg width="30" height="30" viewBox="0 0 100 80" fill="white">
+            <rect width="100" height="15"></rect>
+            <rect y="30" width="100" height="15"></rect>
+            <rect y="60" width="100" height="15"></rect>
+          </svg>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skill.html">Skills</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hello... It's Shivani's</h1>
+      <p>Welcome to my portfolio! I am a passionate Computer Science student with a keen interest in software development, problem-solving, and exploring innovative technologies. This space showcases my journey, skills, and projects that reflect my dedication to learning and building impactful solutions. From coding applications to experimenting with design, I strive to combine creativity with technical expertise. Take a look around and explore the work I have done so far—I am excited to keep growing and sharing my experiences with you!</p>
+      <p>I am particularly interested in areas like web development, software engineering, and problem-solving through programming. Over time, I have worked on projects that helped me strengthen my technical foundation while also improving my design and logical thinking skills. I aim to keep learning, experimenting, and building solutions that not only solve problems but also inspire creativity and innovation.</p>
+      <p>Beyond coding, I enjoy exploring the creative side of technology—whether it’s designing user-friendly interfaces, experimenting with new ideas, or collaborating on innovative solutions. I believe that technology is not just about solving problems but also about creating experiences that are simple, impactful, and meaningful for people.</p>
+      <a href="about.html" class="btn-primary">See More About Me</a>
+    </div>
+
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+  <footer>
+  <div class="footer-container">
+    <p class="h">&copy; 2025 Shivani Patil . All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
+

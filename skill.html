@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Shivani Portfolio</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="skill.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Shivani's Portfolio</div>
+        <div class="hamburger" onclick="toggleMenu()">
+          <svg width="30" height="30" viewBox="0 0 100 80" fill="white">
+            <rect width="100" height="15"></rect>
+            <rect y="30" width="100" height="15"></rect>
+            <rect y="60" width="100" height="15"></rect>
+          </svg>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skill.html">Skills</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main style="padding-top: 100px;">
+    <section class="skills-section">
+      <div class="container">
+        <h1 class="he">My Skills</h1>
+        
+        <div class="skill">
+          <h3>HTML</h3>
+          <div class="skill-bar">
+            <div class="skill-level" style="width: 95%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>CSS</h3>
+          <div class="skill-bar">
+            <div class="skill-level" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-level" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>React</h3>
+          <div class="skill-bar">
+            <div class="skill-level" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>Python</h3>
+          <div class="skill-bar">
+            <div class="skill-level" style="width: 70%;"></div>
+          </div>
+        </div>
+
+      </div>
+      <p class="para">I have developed a strong foundation in front-end and back-end technologies, starting with HTML and CSS to create well-structured, responsive designs. With JavaScript, I bring interactivity and dynamic behavior to my projects, while React allows me to build scalable and modern user interfaces. I also enjoy problem-solving with Python which helps me in areas like logic building, automation, and backend development. Together, these skills allow me to design and develop complete web applications that are both functional and user-friendly.</p>
+      <p class="para">I have experience with HTML, CSS, and JavaScript to build responsive websites. Using React, I create modern interfaces, and with Python, I enhance my problem-solving and backend skills.</p>
+      <p class="para">I am confident in creating structured layouts with HTML and styling them effectively using CSS.With JavaScript, I bring interactivity to my projects.I use React to build dynamic, user-friendly interfaces.Additionally, Python helps me solve problems and work on backend logic.</p>
+    </section>
+  </main>
+  
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+  <footer>
+  <div class="footer-container" style="background-color: #2c3e50; text-align: center; padding: 20px; color: #fff;">
+    <p class="h">&copy; 2025 Pruthviraj Mane. All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

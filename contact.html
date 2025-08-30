@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shivani Portfolio</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Shivani's Portfolio</div>
+        <div class="hamburger" onclick="toggleMenu()">
+          <svg width="30" height="30" viewBox="0 0 100 80" fill="white">
+            <rect width="100" height="15"></rect>
+            <rect y="30" width="100" height="15"></rect>
+            <rect y="60" width="100" height="15"></rect>
+          </svg>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skill.html">Skills</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <main style="padding-top: 100px;">
+    <section class="contact-section">
+      <div class="container">
+        <center><h1 class="h">Contact Me</h1></center>
+        <p class="h1">Feel free to reach out to me using the information below.</p>
+
+        <div class="contact-info" style="margin-top: 40px; text-align: center;">
+          <p class="h">👦Name: Shivani Patil</p>
+          <p class="h">📧Email: shivanipatil8830@gmail.com</p>
+          <p class="h">📞Phone: +91-8600872133</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+  <footer style="margin-top: 250px;">
+  <div class="footer-container" style="background-color: #2c3e50; text-align: center; padding: 20px; color: #fff;">
+    <p class="h">&copy; 2025 Shivani Patil. All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
